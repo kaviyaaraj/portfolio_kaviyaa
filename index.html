@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kaviyaa R — Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Kaviyaa R — Full Stack Developer, MERN Stack Engineer, B.Tech IT at Sri Eshwar College of Engineering."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+<div id="prog"></div>
+
+<!-- ── NAVIGATION ── -->
+<nav>
+  <div class="logo">KR.</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#coding">Coding</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div style="display:flex;gap:.6rem;align-items:center">
+    <button id="theme-btn" aria-label="Toggle theme">🌙</button>
+    <div class="ham" id="ham"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<div class="mob-menu" id="mob-menu">
+  <a href="#about" onclick="closeMobileMenu()">About</a>
+  <a href="#skills" onclick="closeMobileMenu()">Skills</a>
+  <a href="#projects" onclick="closeMobileMenu()">Projects</a>
+  <a href="#experience" onclick="closeMobileMenu()">Experience</a>
+  <a href="#coding" onclick="closeMobileMenu()">Coding</a>
+  <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+</div>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="mesh"></div>
+  <div class="dots"></div>
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+
+  <div class="hero-wrap">
+    <div>
+      <div class="hero-eyebrow">Available for opportunities</div>
+      <h1 class="hero-name">Kaviyaa <span>R</span></h1>
+      <div class="hero-role"><span id="typed-r"></span><span class="cursor">|</span></div>
+      <p class="hero-tagline">
+        Building full-stack web applications with the MERN stack, solving complex algorithmic problems, and crafting robust backend systems. Passionate about technology that creates real impact.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-glow">🚀 Explore My Work</a>
+        <a href="mailto:kaviyaarajkumar@gmail.com" class="btn btn-ghost">📬 Contact Me</a>
+        <a href="#" class="btn btn-ghost">📄 Resume</a>
+      </div>
+      <div class="hero-social">
+        <a href="mailto:kaviyaarajkumar@gmail.com" class="s-link" title="Email">✉️</a>
+        <a href="tel:+919500982465" class="s-link" title="Phone">📞</a>
+        <a href="https://linkedin.com/in/kaviyaa-r-it-415b302b7" class="s-link" target="_blank" title="LinkedIn">🔗</a>
+        <a href="#" class="s-link" title="GitHub">💻</a>
+      </div>
+    </div>
+
+    <div class="avatar-zone">
+      <div class="av-ring">
+        <div class="av-inner">KR</div>
+      </div>
+      <div class="mini-stats">
+        <div class="m-stat"><div class="m-num" data-target="500">0</div><div class="m-lbl">Problems Solved</div></div>
+        <div class="m-stat"><div class="m-num" data-target="2">0</div><div class="m-lbl">Projects Built</div></div>
+        <div class="m-stat"><div class="m-num" data-target="3">0</div><div class="m-lbl">Certifications</div></div>
+        <div class="m-stat"><div class="m-num" data-target="10">0</div><div class="m-lbl">Technologies</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about" style="background:var(--bg2)">
+  <div class="inner">
+    <div class="s-tag">✦ About Me</div>
+    <h2 class="s-title">Passionate about <em>code & craft</em></h2>
+    <div class="about-grid">
+      <div class="about-text fade">
+        <p>I'm Kaviyaa R, a B.Tech Information Technology student at <strong>Sri Eshwar College of Engineering</strong>, driven by a deep passion for building things that work — efficiently, elegantly, and at scale.</p>
+        <p>My journey in tech started with problem-solving and grew into full-stack web development. From crafting RESTful APIs to designing clean React UIs, I love every layer of the stack. I completed a MERN stack internship at iGenuine, where I shipped real production features.</p>
+        <p>When I'm not building, I'm solving — with 500+ problems across LeetCode, CodeChef, and SkillRack, I approach every challenge with a systems-first mindset.</p>
+        <ul class="check-list">
+          <li>B.Tech IT @ Sri Eshwar College of Engineering (2024–2028)</li>
+          <li>MERN Stack Developer — full-stack apps with JWT auth & MongoDB Atlas</li>
+          <li>Competitive Programmer — LeetCode, CodeChef, SkillRack</li>
+          <li>Java Spring Boot — microservices, REST APIs, JPA</li>
+          <li>SSLC Topper — 100% at PSG Sarvajana Higher Secondary School</li>
+        </ul>
+      </div>
+      <div class="big-stats fade">
+        <div class="b-stat"><div class="b-num" data-target="500">0+</div><div class="b-lbl">Problems Solved</div></div>
+        <div class="b-stat"><div class="b-num" data-target="2">0+</div><div class="b-lbl">Projects Built</div></div>
+        <div class="b-stat"><div class="b-num" data-target="1">0</div><div class="b-lbl">Internship Completed</div></div>
+        <div class="b-stat"><div class="b-num" data-target="100">0%</div><div class="b-lbl">SSLC Score</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── EDUCATION ── -->
+<section id="education">
+  <div class="inner">
+    <div class="s-tag">🎓 Education</div>
+    <h2 class="s-title">Academic <em>Background</em></h2>
+    <p class="s-desc">A strong academic foundation across computer science and engineering.</p>
+    <div class="tl fade">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-top">
+          <div class="tl-school">Sri Eshwar College of Engineering</div>
+          <div class="tl-yr">2024 – 2028</div>
+        </div>
+        <div class="tl-deg">Bachelor of Technology — Information Technology</div>
+        <div class="tl-score">CGPA: 7.6 (Till 2nd Semester)</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-top">
+          <div class="tl-school">PSG Sarvajana Higher Secondary School</div>
+          <div class="tl-yr">2022 – 2023</div>
+        </div>
+        <div class="tl-deg">HSC — Higher Secondary Certificate</div>
+        <div class="tl-score">75%</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-top">
+          <div class="tl-school">PSG Sarvajana Higher Secondary School</div>
+          <div class="tl-yr">2020 – 2021</div>
+        </div>
+        <div class="tl-deg">SSLC — Secondary School Leaving Certificate</div>
+        <div class="tl-score">100% 🏆</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SKILLS ── -->
+<section id="skills" style="background:var(--bg2)">
+  <div class="inner">
+    <div class="s-tag">⚡ Tech Stack</div>
+    <h2 class="s-title">Skills & <em>Technologies</em></h2>
+    <p class="s-desc">Technologies I work with across the full web development lifecycle.</p>
+    <div class="sk-grid fade">
+      <div class="sk-card">
+        <div class="sk-head">🌐 Web Development</div>
+        <div class="chips">
+          <span class="chip">HTML</span><span class="chip">CSS</span>
+          <span class="chip">JavaScript</span><span class="chip">React.js</span>
+          <span class="chip">Node.js</span><span class="chip">Express.js</span>
+        </div>
+      </div>
+      <div class="sk-card">
+        <div class="sk-head">💻 Languages</div>
+        <div class="chips">
+          <span class="chip">C</span><span class="chip">C++</span><span class="chip">Java</span><span class="chip">JavaScript</span>
+        </div>
+      </div>
+      <div class="sk-card">
+        <div class="sk-head">🗄️ Databases</div>
+        <div class="chips">
+          <span class="chip">MongoDB</span><span class="chip">MongoDB Atlas</span><span class="chip">MySQL</span>
+        </div>
+      </div>
+      <div class="sk-card">
+        <div class="sk-head">🔧 Frameworks</div>
+        <div class="chips">
+          <span class="chip">MERN Stack</span><span class="chip">Spring Boot</span><span class="chip">Spring Data JPA</span>
+        </div>
+      </div>
+      <div class="sk-card">
+        <div class="sk-head">🧠 Core Concepts</div>
+        <div class="chips">
+          <span class="chip">Data Structures</span><span class="chip">Algorithms</span>
+          <span class="chip">OOP</span><span class="chip">DBMS</span><span class="chip">REST APIs</span>
+        </div>
+      </div>
+      <div class="sk-card">
+        <div class="sk-head">🛡️ Security & Auth</div>
+        <div class="chips">
+          <span class="chip">JWT Authentication</span><span class="chip">Role-Based Access</span><span class="chip">Secure Backends</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROJECTS ── -->
+<section id="projects">
+  <div class="inner">
+    <div class="s-tag">🚀 Projects</div>
+    <h2 class="s-title">Featured <em>Work</em></h2>
+    <p class="s-desc">Real-world applications demonstrating full-stack engineering skills.</p>
+    <div class="proj-grid fade">
+      <div class="proj-card">
+        <div class="proj-ico">🔖</div>
+        <div class="proj-title">Bookmark Organization Tool</div>
+        <div class="proj-desc">A full-stack bookmark management application built with the MERN stack. Features JWT-based authentication, RESTful API endpoints for CRUD operations, MongoDB Atlas for cloud database management, and a clean responsive React UI for easy bookmark search and categorization.</div>
+        <div class="tech-row">
+          <span class="t-tag">MongoDB</span><span class="t-tag">Express.js</span><span class="t-tag">React.js</span><span class="t-tag">Node.js</span><span class="t-tag">JWT</span><span class="t-tag">MongoDB Atlas</span>
+        </div>
+        <div class="feat-row">
+          <span class="f-tag">JWT Auth</span><span class="f-tag">CRUD APIs</span><span class="f-tag">Cloud DB</span><span class="f-tag">Responsive UI</span>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-ico">🚂</div>
+        <div class="proj-title">Smart Railway Timetable & Platform Allocation</div>
+        <div class="proj-desc">A railway management system built with Java Spring Boot that automates train scheduling and platform allocation. Business logic algorithms prevent platform conflicts, MySQL with Spring Data JPA handles efficient data retrieval, and role-based access control secures admin and staff operations.</div>
+        <div class="tech-row">
+          <span class="t-tag">Java</span><span class="t-tag">Spring Boot</span><span class="t-tag">MySQL</span><span class="t-tag">Spring Data JPA</span><span class="t-tag">REST APIs</span>
+        </div>
+        <div class="feat-row">
+          <span class="f-tag">Auto Scheduling</span><span class="f-tag">Conflict Prevention</span><span class="f-tag">Role-Based Access</span><span class="f-tag">Real-Time Updates</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── EXPERIENCE ── -->
+<section id="experience" style="background:var(--bg2)">
+  <div class="inner">
+    <div class="s-tag">💼 Experience</div>
+    <h2 class="s-title">Internship <em>Experience</em></h2>
+    <p class="s-desc">Hands-on industry exposure building production web applications.</p>
+    <div class="exp-grid fade">
+      <div class="exp-card">
+        <div class="exp-top">
+          <div class="exp-co">iGenuine Tech Training</div>
+          <div class="exp-yr">Dec 2025</div>
+        </div>
+        <div class="exp-role">MERN Stack Developer Intern</div>
+        <ul class="exp-pts">
+          <li>Gained hands-on experience in full-stack web development using the MERN stack</li>
+          <li>Implemented JWT-based authentication for secure user management</li>
+          <li>Built RESTful APIs for data-driven application features</li>
+          <li>Integrated MongoDB Atlas for cloud-based, scalable database operations</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">MongoDB</span><span class="chip">Express.js</span>
+          <span class="chip">React</span><span class="chip">Node.js</span><span class="chip">JWT</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CODING PROFILES ── -->
+<section id="coding">
+  <div class="inner">
+    <div class="s-tag">💻 Coding Profiles</div>
+    <h2 class="s-title">Competitive <em>Programming</em></h2>
+    <p class="s-desc">Consistent problem solving across top competitive programming platforms.</p>
+    <div class="cod-grid fade">
+      <div class="cod-card">
+        <div class="cod-ico">🟡</div>
+        <div class="cod-name">LeetCode</div>
+        <div class="cod-row">Contest Rating: <strong>212</strong></div>
+        <div class="cod-row">Active problem solver</div>
+      </div>
+      <div class="cod-card">
+        <div class="cod-ico">⭐</div>
+        <div class="cod-name">CodeChef</div>
+        <div class="cod-row">Rating: <strong>100</strong></div>
+        <div class="cod-row">Regular contestant</div>
+      </div>
+      <div class="cod-card">
+        <div class="cod-ico">🔴</div>
+        <div class="cod-name">SkillRack</div>
+        <div class="cod-row">Problems Solved: <strong>500+</strong></div>
+        <div class="cod-row">Consistent performer</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CERTIFICATIONS ── -->
+<section id="certifications" style="background:var(--bg2)">
+  <div class="inner">
+    <div class="s-tag">📜 Certifications</div>
+    <h2 class="s-title">Verified <em>Credentials</em></h2>
+    <p class="s-desc">Industry-recognized certifications validating technical expertise.</p>
+    <div class="cert-grid fade">
+      <div class="cert-card">
+        <div class="cert-ico">🗄️</div>
+        <div><div class="cert-nm">SQL Certification</div><div class="cert-is">SkillRack · 2025</div></div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-ico">⚡</div>
+        <div><div class="cert-nm">Mastering DSA using C and C++</div><div class="cert-is">Udemy · 2024</div></div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-ico">💻</div>
+        <div><div class="cert-nm">Problem Solving through Programming in C</div><div class="cert-is">Sololearn · 2023</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="inner">
+    <div class="s-tag">📬 Contact</div>
+    <h2 class="s-title">Get In <em>Touch</em></h2>
+    <p class="s-desc">Open to internship opportunities, project collaborations, and full-time roles. Let's connect!</p>
+    <div class="ct-wrap fade">
+      <div class="ct-info">
+        <div class="ct-item">
+          <div class="ct-ico">✉️</div>
+          <div><div class="ct-lbl">Email</div><div class="ct-val">kaviyaarajkumar@gmail.com</div></div>
+        </div>
+        <div class="ct-item">
+          <div class="ct-ico">📞</div>
+          <div><div class="ct-lbl">Phone</div><div class="ct-val">+91 9500982465</div></div>
+        </div>
+        <div class="ct-item">
+          <div class="ct-ico">🔗</div>
+          <div>
+            <div class="ct-lbl">LinkedIn</div>
+            <div class="ct-val"><a href="https://linkedin.com/in/kaviyaa-r-it-415b302b7" target="_blank" style="color:var(--cyan);text-decoration:none">kaviyaa-r-it-415b302b7</a></div>
+          </div>
+        </div>
+        <div class="ct-item">
+          <div class="ct-ico">📍</div>
+          <div><div class="ct-lbl">Location</div><div class="ct-val">Tamil Nadu, India</div></div>
+        </div>
+      </div>
+
+      <div class="ct-form">
+        <div class="f-row">
+          <div class="f-grp"><label>Your Name</label><input id="cf-n" type="text" placeholder="Jane Doe"/></div>
+          <div class="f-grp"><label>Your Email</label><input id="cf-e" type="email" placeholder="jane@example.com"/></div>
+        </div>
+        <div class="f-grp"><label>Subject</label><input id="cf-s" type="text" placeholder="Internship / Collaboration / Project"/></div>
+        <div class="f-grp">
+          <label>Message</label>
+          <textarea id="cf-m" placeholder="Hi Kaviyaa, I'd love to connect about..."></textarea>
+        </div>
+        <button class="btn btn-glow" onclick="sendMessage()" style="width:100%;justify-content:center;padding:.875rem">
+          📤 Send Message
+        </button>
+        <div id="f-status" style="text-align:center;font-size:.85rem;color:var(--green);display:none;margin-top:.4rem"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="ft-inner">
+    <div class="ft-soc">
+      <a href="mailto:kaviyaarajkumar@gmail.com" title="Email">✉️</a>
+      <a href="tel:+919500982465" title="Phone">📞</a>
+      <a href="https://linkedin.com/in/kaviyaa-r-it-415b302b7" target="_blank" title="LinkedIn">🔗</a>
+      <a href="#" title="GitHub">💻</a>
+    </div>
+    <div class="ft-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#coding">Coding</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="ft-copy">Designed & Developed by <span>Kaviyaa R</span> · © 2025 All rights reserved</div>
+  </div>
+</footer>
+
+<!-- External Scripts -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
